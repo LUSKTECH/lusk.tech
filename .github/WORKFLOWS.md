@@ -53,9 +53,8 @@ Add these secrets in GitHub Settings → Secrets and variables → Actions:
 ### SonarCloud
 1. Sign up at https://sonarcloud.io
 2. Import repository
-3. Copy token from project settings
-4. Add as `SONAR_TOKEN`
-5. Update `sonar-project.properties` with your org/project key
+3. Enable secretless analysis in the organization settings (no token needed)
+4. Update `sonar-project.properties` with your org/project key
 
 ### Netlify (if not using Netlify's GitHub integration)
 1. Get auth token from Netlify User Settings → Applications

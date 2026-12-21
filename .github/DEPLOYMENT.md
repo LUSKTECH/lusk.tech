@@ -291,7 +291,6 @@ npx vite-bundle-visualizer
 **GitHub Secrets:**
 - `CODECOV_TOKEN` - Code coverage reporting
 - `SNYK_TOKEN` - Security scanning
-- `SONAR_TOKEN` - Code quality analysis
 
 ### Adding New Variables
 
