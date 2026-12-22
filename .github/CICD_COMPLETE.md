@@ -208,7 +208,6 @@ All PRs must pass:
    Add these to GitHub Settings → Secrets:
    - `CODECOV_TOKEN`
    - `SNYK_TOKEN`
-   - `SONAR_TOKEN`
    - `NETLIFY_AUTH_TOKEN`
    - `NETLIFY_SITE_ID`
 
