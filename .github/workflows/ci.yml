@@ -177,7 +177,7 @@ jobs:
           path: dist/
       - name: Run Lighthouse CI
         run: |
-          npm install -g @lhci/cli
+          npm install -g @lhci/cli@0.18.0
           npx serve -s dist -l 3000 &
           sleep 5
           lhci autorun
