@@ -4,22 +4,22 @@ const projects = [
     {
         title: 'Rookie Hockey',
         link: 'https://rookiehockey.ca/',
-        image: '/portfolio/portfolio-rookiehockey.png'
+        image: '/portfolio/portfolio-rookiehockey.webp'
     },
     {
         title: 'Locotek',
         link: 'https://locotek.ca/',
-        image: '/portfolio/portfolio-locotek.png'
+        image: '/portfolio/portfolio-locotek.webp'
     },
     {
         title: 'Lusk App',
         link: 'https://lusk.app/',
-        image: '/portfolio/portfolio-lusk-app.png'
+        image: '/portfolio/portfolio-lusk-app.webp'
     },
     {
         title: 'A Cut Above Lawn Care',
         link: 'https://acutabovelawncareinc.com/',
-        image: '/portfolio/portfolio-acutabove.png'
+        image: '/portfolio/portfolio-acutabove.webp'
     }
 ];
 
