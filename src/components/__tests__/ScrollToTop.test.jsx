@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { render } from '@testing-library/react';
+import { render, waitFor } from '@testing-library/react';
 import { BrowserRouter, Routes, Route, useNavigate } from 'react-router-dom';
 import ScrollToTop from '../ScrollToTop';
 import { useEffect } from 'react';
@@ -53,11 +53,10 @@ describe('ScrollToTop', () => {
             </BrowserRouter>
         );
         
-        // Wait for navigation
-        await new Promise(resolve => setTimeout(resolve, 200));
-        
         // Should be called at least twice (initial + navigation)
-        expect(scrollToSpy.mock.calls.length).toBeGreaterThanOrEqual(2);
+        await waitFor(() => {
+            expect(scrollToSpy.mock.calls.length).toBeGreaterThanOrEqual(2);
+        }, { timeout: 4000 });
     });
 
     it('renders nothing', () => {
