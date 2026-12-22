@@ -388,11 +388,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📈 Repository Statistics
 
 <!-- GitHub Stats -->
-![Alt](https://repobeats.axiom.co/api/embed/YOUR_REPOBEATS_TOKEN.svg "Repobeats analytics image")
-
-### Language Distribution
-
-![Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=LUSKTECH&repo=lusk.tech&layout=compact&theme=default&hide_border=true)
+[![Repository card for LUSKTECH/lusk.tech](https://github-stats-extended.vercel.app/api/pin/?username=LUSKTECH&repo=lusk.tech&theme=default&hide_border=true)](https://github.com/LUSKTECH/lusk.tech)
 
 ### Contribution Activity
 

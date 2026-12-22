@@ -97,23 +97,6 @@ Some badges require configuration with actual values. Replace placeholders with 
 3. Replace `lusktechnologies/lusk.tech` with your actual `{org}/{repo}`
 4. Add `CODECOV_TOKEN` to GitHub Secrets
 
-### 7. Repobeats Analytics
-
-**Current Badge:**
-
-```markdown
-![Alt](https://repobeats.axiom.co/api/embed/YOUR_REPOBEATS_TOKEN.svg "Repobeats analytics image")
-```
-
-**How to configure:**
-
-1. Go to <https://repobeats.axiom.co/>
-2. Connect your GitHub repository
-3. Get your embed token
-4. Replace `YOUR_REPOBEATS_TOKEN` with your actual token
-
-**Alternative:** Remove this section if you don't want detailed analytics
-
 ## 📊 Badge Categories
 
 ### Build & Deployment (Auto-configured)
@@ -204,9 +187,8 @@ Available logos: <https://simpleicons.org/>
 If you want a cleaner README, consider removing:
 
 1. **Uptime Robot** - Only useful if you have frequent downtime issues
-2. **Repobeats** - Detailed analytics might be overkill
-3. **Language Distribution** - Obvious for a React project
-4. **Contributor Activity** - Not relevant for single-developer projects
+2. **Repository card** - Repeats details already shown on the GitHub page
+3. **Contributor Activity** - Not relevant for single-developer projects
 
 ## 📚 Resources
 
